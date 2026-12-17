@@ -1,229 +1,111 @@
-<div align="center">
-
-# 👋 Hi, I'm Mohammad El Prince
-
-### AI Software Engineer • Agentic AI Developer • AWS Cloud Engineer
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Building+Production+AI+Applications;Designing+Cloud-Native+Systems;Creating+Agentic+AI+Workflows;FastAPI+%7C+Python+%7C+AWS+%7C+React" alt="Typing SVG" />
-
-<br>
-
-<a href="https://elprince.net">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-elprince.net-0A66C2?style=for-the-badge"/>
-</a>
-
-<a href="https://linkedin.com/in/mohammad-elprince">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:mohammad-elprince@proton.me">
-<img src="https://img.shields.io/badge/Email-ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=elprince-dev&style=for-the-badge&color=blue"/>
-
-</div>
-
----
-
-# 🚀 About Me
-
-I'm a software engineer passionate about building **production-ready AI systems** powered by Large Language Models, cloud-native infrastructure, and scalable backend services.
-
-My background combines:
-
-- 🤖 Agentic AI
-- 🧠 Large Language Models (LLMs)
-- 🔍 Retrieval-Augmented Generation (RAG)
-- ☁️ AWS Cloud & Serverless
-- ⚡ FastAPI Backend Development
-- 🌐 Modern React & Next.js Applications
-
-I enjoy transforming complex problems into reliable software with clean architecture and thoughtful engineering.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-# 💼 Currently
-
-- 🔭 Building AI-powered software applications
-- 🌱 Exploring multi-agent systems and Model Context Protocol (MCP)
-- ☁️ Designing scalable serverless architectures on AWS
-- 📚 Continuously learning modern AI engineering practices
-- 🎯 Open to AI Software Engineer, Backend Engineer, Cloud Engineer, and Agentic AI roles
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-# 🛠 Tech Stack
-
-### Languages
-
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,sql,html,css" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-### AI Engineering
-
-<p align="center">
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
-
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=flat-square)
-
-![LangGraph](https://img.shields.io/badge/LangGraph-4CAF50?style=flat-square)
-
-![RAG](https://img.shields.io/badge/RAG-FF9800?style=flat-square)
-
-![MCP](https://img.shields.io/badge/MCP-8E44AD?style=flat-square)
-
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-### Backend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mongodb,mysql,sqlite" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-### Frontend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-### Cloud & DevOps
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,bash" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-**AWS Services**
-
-```
-CDK • Lambda • API Gateway • CloudFront
-S3 • RDS • IAM • VPC • Route53
-```
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-# 🚀 What I Build
-
-🧠 AI Agents
-
-> Autonomous AI workflows powered by modern LLMs.
-
-☁️ Cloud-Native Systems
-
-> Serverless applications designed for scalability and reliability.
-
-📚 Retrieval-Augmented Generation
-
-> AI systems capable of grounding responses using external knowledge.
-
-⚡ Backend APIs
-
-> Fast, secure APIs built with FastAPI and Python.
-
-🌐 Full-Stack Applications
-
-> Modern web applications using React, Next.js and TypeScript.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-# 🏆 Certifications
-
-✅ AWS Certified Solutions Architect – Associate
-
-✅ AWS Certified Cloud Practitioner
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-# 📈 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=elprince-dev&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elprince-dev&layout=compact&theme=github_dark&hide_border=true"/>
-
+  <a href="https://elprince.net">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/header-dark.svg">
+      <img alt="Mohammad El Prince, Agentic AI Software Engineer" src="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/header-light.svg" width="100%">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=elprince-dev&theme=github-dark-blue&hide_border=true"/>
-
+  I build production AI and serverless systems on AWS, at Amazon and on my own, and I own them end to end: architecture, infrastructure as code, tests and monitoring.
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-# 📊 Contribution Graph
-
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=elprince-dev&theme=github-compact&hide_border=true"/>
-
+  <a href="https://elprince.net"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/button-work-dark.svg"><img alt="View my work" src="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/button-work-light.svg" height="40"></picture></a>
+  <a href="https://elprince.net/Resume%20-%20External.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/button-resume-dark.svg"><img alt="Resume" src="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/button-resume-light.svg" height="40"></picture></a>
+  <a href="https://www.linkedin.com/in/elprince-dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/button-linkedin-dark.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/button-linkedin-light.svg" height="40"></picture></a>
+  <a href="mailto:mohammad-elprince@proton.me"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/button-email-dark.svg"><img alt="Email" src="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/button-email-light.svg" height="40"></picture></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
+## Selected work
 
-# 🏅 GitHub Trophies
+### Noor AI
 
-<p align="center">
+An Islamic Q&A assistant that answers from the Quran and hadith and cites the verse or hadith behind every answer. It is live at [nooraichat.com](https://nooraichat.com) with free questions and paid plans.
 
-<img src="https://github-profile-trophy.vercel.app/?username=elprince-dev&theme=algolia&no-frame=true&column=4&margin-w=15&margin-h=15"/>
-
+<p>
+  <a href="https://nooraichat.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/noor-ai-dark.webp">
+      <img alt="The Noor AI home page: Bring your questions. Noor brings the sources." src="https://raw.githubusercontent.com/elprince-dev/elprince-dev/main/assets/noor-ai-light.webp" width="100%">
+    </picture>
+  </a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
+- **Citations come from the data.** Each verse and hadith is its own retrieval unit with its citation attached, so the model quotes references and cannot invent them. Amazon Bedrock Knowledge Base on S3 Vectors, Cohere multilingual embeddings for Arabic and English, Claude Haiku 4.5.
+- **Serverless end to end.** Streaming FastAPI on Lambda behind CloudFront, a LangChain agent with DynamoDB memory, Cognito sign-in and Stripe billing with per-user cost limits, deployed as eight AWS CDK stacks.
+- **Measured in production.** Per-request traces of latency, tokens and cost feed a CloudWatch dashboard and alarms. An offline harness scores a golden dataset with an LLM judge, and user feedback routes weak answers back into it. 1,900+ automated tests.
 
-# 🐍 Contribution Snake
+<sub>Python · FastAPI · LangChain · Amazon Bedrock · AWS CDK · DynamoDB · Next.js · Tailwind CSS</sub>
+
+[Live site](https://nooraichat.com) · [Demo video](https://www.youtube.com/watch?v=Lj784Wq4Fnc)
+
+### MatchLayer
+
+An ATS simulator that shows candidates how their resume scores against a job description, and why. In progress as a seven-phase build from MVP to SaaS.
+
+- Match scores combine sentence-embedding similarity in pgvector with keyword coverage, plus a skill-gap breakdown and suggestions.
+- Streamed AI coaching for resume feedback, bullet rewrites and interview questions, now growing into LangGraph agent workflows.
+- A Next.js and FastAPI monorepo on PostgreSQL and Redis, with TypeScript types and Zod schemas generated from the API's OpenAPI spec.
+
+<sub>Python · FastAPI · sentence-transformers · pgvector · LangGraph · Next.js · TypeScript · Docker</sub>
+
+[Repository](https://github.com/elprince-dev/MatchLayer)
+
+### YasMade
+
+An online shop and workshop-booking site for a handmade embroidery business, used by real customers.
+
+- React (Vite) storefront with cart, orders, workshop booking, a blog and an admin dashboard, on Supabase with Zustand state.
+- Moved from Netlify and Vercel to AWS: S3 and CloudFront hosting, SES email through Lambda, and a self-mutating CDK pipeline.
+
+<sub>React · Vite · Tailwind CSS · Supabase · Zustand · AWS CDK · CloudFront · SES</sub>
+
+[Live site](https://dev.yasmade.net) · [Demo video](https://www.youtube.com/watch?v=v2QkcMPeY3w) · [AWS repository](https://github.com/elprince-dev/YasMadeAWS)
+
+## At Amazon
+
+I build serverless tools and platform features for Amazon's fulfillment network in Ontario.
+
+- 20+ serverless automations and services (Python, TypeScript, Lambda, EventBridge, CDK) that turn operational data into real-time alerts for managers through Slack, SES and SNS.
+- Backend and data features for a quality management platform in daily production use: tRPC endpoints, DynamoDB models with GSI-backed queries and defect analytics, shipped at 100% test coverage.
+- An LLM-powered Slack bot on Amazon Bedrock that answers operational questions from S3 data.
+
+Before this I spent almost four years in fulfillment operations leading teams of 50+, and that work decides which problems my tools solve. Before Amazon I did mechanical engineering research: an MSc and an MEng, fluid-flow work with Saudi Aramco, and three peer-reviewed papers.
+
+## Stack
 
 <p align="center">
-
-<img src="https://raw.githubusercontent.com/elprince-dev/elprince-dev/output/github-contribution-grid-snake-dark.svg"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cfastapi%2Cnodejs%2Creact%2Cnextjs%2Ctailwind%2Caws%2Cdynamodb%2Cpostgres%2Credis%2Csupabase%2Cdocker%2Cgithubactions%2Clinux%2Cgit&perline=8&theme=dark">
+    <img alt="Python, TypeScript, FastAPI, Node.js, React, Next.js, Tailwind CSS, AWS, DynamoDB, PostgreSQL, Redis, Supabase, Docker, GitHub Actions, Linux and Git" src="https://skillicons.dev/icons?i=py%2Cts%2Cfastapi%2Cnodejs%2Creact%2Cnextjs%2Ctailwind%2Caws%2Cdynamodb%2Cpostgres%2Credis%2Csupabase%2Cdocker%2Cgithubactions%2Clinux%2Cgit&perline=8&theme=light">
+  </picture>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
+| Area | Tools |
+| :--- | :--- |
+| AI | Amazon Bedrock (Claude, Knowledge Bases), LangChain, LangGraph, RAG, embeddings, S3 Vectors, pgvector, LLM evaluation |
+| AWS | CDK, Lambda, API Gateway, DynamoDB, S3, EventBridge, CloudFront, Lambda@Edge, Cognito, SES, SNS, IAM, VPC, Route 53, CloudWatch |
+| Backend | Python, FastAPI, Node.js, tRPC, PostgreSQL, Redis, Supabase, SQL |
+| Frontend | TypeScript, React 19, Next.js, Vite, Tailwind CSS, Zustand |
+| Quality | pytest, Vitest, property-based testing (Hypothesis, fast-check), Storybook, CI/CD, WCAG 2.1 AA |
 
-# 🌎 Let's Connect
+## Certifications
+
+- AWS Certified Solutions Architect – Associate
+- AWS Certified Cloud Practitioner
+- IBM Machine Learning with Python and Deep Learning with Keras (Coursera)
+
+## Ready to connect?
+
+I'm open to AI engineering, backend and cloud roles, and lately I'm going deeper into multi-agent systems and the Model Context Protocol. Reach me by [email](mailto:mohammad-elprince@proton.me) or on [LinkedIn](https://www.linkedin.com/in/elprince-dev/).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elprince-dev/elprince-dev/output/github-contribution-grid-snake-dark.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/elprince-dev/elprince-dev/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
 <p align="center">
-
-<p align="center">
-
-<a href="https://elprince.net">
-<img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge"/>
-</a>
-
-<a href="https://linkedin.com/in/mohammad-elprince">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:mohammad-elprince@proton.me">
-<img src="https://img.shields.io/badge/Email-ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail"/>
-</a>
-
+  <sub><i>“Verily, Allah loves that when any one of you does a job, he perfects it.”</i> Prophet Muhammad ﷺ</sub>
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2"/>
-
-<div align="center">
-
-### *Building intelligent software that combines AI, cloud infrastructure, and scalable engineering.*
-
-⭐ If you find my projects interesting, feel free to explore my repositories or connect with me!
-
-</div>
